@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & OS configuration files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Game save data and generated assets
+source/data/*
+!source/data/.gitkeep
+source/pattern/*
+!source/pattern/.gitkeep
+crashreport.txt
+*_data
